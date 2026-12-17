@@ -13,6 +13,12 @@
 
 <p align="center"><sub>源码仓库：github.com/cocorush88/nonote · 欢迎 Star、提 Issue、自托管</sub></p>
 
+<p align="center">
+  <b><a href="https://cocorush88.github.io/nonote/">在线体验（零配置演示）</a></b> ·
+  <b><a href="https://github.com/cocorush88/nonote/releases">桌面安装版下载</a></b> ·
+  <b><a href="https://cocorush88.github.io/nonote/app/">直接打开演示</a></b>
+</p>
+
 ## 功能
 
 - **一句话记录**：说人话就行 ——「明天下午3点前把报告发给老王 #工作」「拿铁 18 元 #餐饮」「跑步 30 分钟 5 公里」「科研：整理了本周的实验记录」「记个梦，昨晚梦见…」。AI 自动拆出时间、金额、标签和提醒并归类；一句话里有多个事项会自动拆开；没配 AI Key 时退化为规则解析，演示模式也能用。
