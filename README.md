@@ -15,7 +15,7 @@
 
 <p align="center">
   <b><a href="https://cocorush88.github.io/nonote/">在线体验（零配置演示）</a></b> ·
-  <b><a href="https://github.com/cocorush88/nonote/releases">桌面安装版下载</a></b> ·
+  <b><a href="https://github.com/cocorush88/nonote/releases/download/v0.1.0/Jot-Setup-0.1.0.exe">桌面安装版下载</a></b> ·
   <b><a href="https://cocorush88.github.io/nonote/app/">直接打开演示</a></b>
 </p>
 
