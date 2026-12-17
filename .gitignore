@@ -1,0 +1,11 @@
+node_modules/
+dist/
+renderer/
+release/
+.tools/
+*.local
+.DS_Store
+
+vibe_images/
+.wrangler/
+*.tsbuildinfo

@@ -1,0 +1,4 @@
+project_id = "jot"
+
+[functions.api]
+verify_jwt = false
