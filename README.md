@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/promo/01-cover.png" width="340" alt="记一下 · 说人话，帮你记" />
-</p>
-
 <h1 align="center">记一下 · Jot</h1>
 
 <p align="center">
