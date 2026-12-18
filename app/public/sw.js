@@ -1,4 +1,4 @@
-const CACHE = 'jot-v2';
+const CACHE = 'jot-v3';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

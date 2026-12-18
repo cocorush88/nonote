@@ -167,6 +167,7 @@ function Main() {
   };
 
   const editingItem = editing ? s.items.find((i) => i.id === editing.id) || editing : null;
+  const mobileIdx = MOBILE_ITEMS.findIndex((t) => t.v === s.view);
 
   return (
     <div className="app">
@@ -246,6 +247,14 @@ function Main() {
       </main>
 
       <nav className="mobile-nav">
+        <span
+          className="mobile-nav-pill"
+          aria-hidden="true"
+          style={{
+            transform: `translateX(${Math.max(mobileIdx, 0) * 100}%)`,
+            opacity: mobileIdx < 0 ? 0 : 1,
+          }}
+        />
         {MOBILE_ITEMS.map((t) => (
           <button
             key={t.v}

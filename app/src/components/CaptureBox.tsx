@@ -451,12 +451,6 @@ export function CaptureBox({
     stopSession(session, true);
   };
 
-  const placeholder = compact
-    ? '记点什么…'
-    : hero
-      ? '说点什么：任务、想法、科研进展、梦、记一笔收支…'
-      : '想起什么就说什么：任务、ddl、科研进展、花了 / 收到多少钱、做了一个梦…';
-
   return (
     <div
       className={`capture ${compact ? 'compact' : ''} ${hero ? 'hero' : ''} ${dragging ? 'dragging' : ''} ${
@@ -466,9 +460,6 @@ export function CaptureBox({
       onDragLeave={() => setDragging(false)}
       onDrop={onDrop}
     >
-      <div className="capture-spark">
-        <Icon name="sparkles" size={compact ? 16 : hero ? 20 : 18} />
-      </div>
       <div className="capture-main">
         {voiceMode ? (
           <button
@@ -510,7 +501,8 @@ export function CaptureBox({
             ref={ref}
             rows={1}
             value={text}
-            placeholder={placeholder}
+            aria-label="记点什么"
+            placeholder="记点什么…"
             onChange={(e) => setText(e.target.value)}
             onPaste={onPaste}
             onKeyDown={(e) => {
